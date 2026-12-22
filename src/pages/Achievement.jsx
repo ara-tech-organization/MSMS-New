@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
+import Seo from '../components/Seo';
 import Header from '../components/Header';
 import AchievetHero from '../components/achievements/AchieveHero';
 // import Contactus from '../components/contact/ContactUs';
@@ -21,6 +22,12 @@ const Achieve = () => {
 
   return (
     <>
+      <Seo
+        title="School Achievements | Morning Star Matriculation School (MSMS)"
+        description="Explore Morning Star Matriculation School's achievements, student accomplishments and academic milestones celebrating excellence and all-round development."
+        keywords="School Achievements in Thanjavur, Student Achievements, Academic Excellence in Thanjavur, Best Schools in Thanjavur, School Awards in Thanjavur"
+        path="/achievements/"
+      />
       <Header />
 
       <section data-aos="fade-up">

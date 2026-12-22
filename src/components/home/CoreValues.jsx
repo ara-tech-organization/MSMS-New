@@ -49,7 +49,7 @@ const CoreValues = () => {
           <span className={styles.why}>MSMS CORE VALUES</span>
           <h2 className={styles.title}>Guiding Principles That Shape Our Students</h2>
           <p className={styles.description}>
-           At Morning Star Matriculation School, our core values guide every step of a student's journey—shaping them into responsible, respectful, and successful individuals.
+           At Morning Star Matriculation School, our core values guide every step of a student's journey, shaping them into responsible, respectful, and successful individuals. Our commitment to quality education and character development makes us a trusted choice among parents looking for the Best Schools in Thanjavur.
           </p>
 
           <div className={styles.gridValues}>

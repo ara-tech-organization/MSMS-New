@@ -19,7 +19,7 @@ const Hero = () => {
             Shine Brighter
           </h1>
           <p className={styles.text}>
-            Discover holistic learning, digital innovation, and compassionate guidance—right here in Thanjavur.
+            Discover holistic learning, digital innovation, and compassionate guidance right here in Thanjavur. At Morning Star Matriculation School, we are committed to nurturing young minds through quality education and modern teaching methods. Our dedication to academic excellence makes us a preferred choice for parents exploring the Best Schools in Thanjavur.
           </p>
           <Link to="/contact">
             <button className={styles.cta}>

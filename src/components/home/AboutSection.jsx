@@ -32,15 +32,15 @@ const AboutSection = () => {
         <div className={styles.content}>
           <span className={styles.label}>ABOUT US</span>
           <h2 className={styles.title}>
-            History of{" "}
+            History of Morning Star Matriculation School,{" "}
             <span className={styles.highlight}>
-              MSMS
+              Thanjavur
               <img src={circleHighlight} alt="circle highlight" />
             </span>
             <br />
           </h2>
           <p className={styles.description}>
-            Established in 1994 in Thanjavur, Morning Star Matriculation School (MSMS) has grown into a respected institution dedicated to academic excellence and holistic development. We blend traditional values with modern educational practices to foster integrity, creativity, and critical thinking in every student. <br />
+            Established in 1994 in Thanjavur, Morning Star Matriculation School (MSMS) has grown into a respected institution dedicated to academic excellence and holistic development. As one of the established Best Matriculation Schools in Thanjavur, MSMS blends traditional values with modern educational practices to foster integrity, creativity, and critical thinking in every student. <br />
             Our experienced faculty, nurturing environment, and dynamic curriculum ensure that students are not only academically strong but also morally grounded and future-ready. MSMS continues to inspire young minds to become confident, compassionate, and capable leaders in a rapidly changing world.
           </p>
           {/* <div className={styles.features}>

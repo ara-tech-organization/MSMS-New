@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
+import Seo from '../components/Seo';
 import Header from '../components/Header';
 import GalleryHero from '../components/gallery/GalleryHero';
 import GalleryPics from '../components/gallery/GalleryPics';
@@ -18,6 +19,12 @@ const Gallery = () => {
 
   return (
     <>
+      <Seo
+        title="Gallery | Morning Star Matriculation School (MSMS)"
+        description="Explore the Morning Star Matriculation School gallery featuring campus activities, celebrations, student events and memorable moments in Thanjavur."
+        keywords="Morning Star School Gallery, School Photos in Thanjavur, School Events in Thanjavur, Student Activities, Morning Star Matriculation School Photos"
+        path="/gallery/"
+      />
       <Header />
 
       <section data-aos="fade-up">

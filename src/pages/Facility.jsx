@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
+import Seo from '../components/Seo';
 import Header from '../components/Header';
 import FacilityHero from '../components/facilities/FacilityHero';
 import FacilitiesSection from '../components/facilities/FacilitiesSection';
@@ -22,6 +23,12 @@ const Facility = () => {
 
   return (
     <>
+      <Seo
+        title="School Facilities | Morning Star Matriculation School (MSMS)"
+        description="Explore modern school facilities at Morning Star Matriculation School, Thanjavur, including smart classrooms, science labs, library and transport."
+        keywords="School Facilities in Thanjavur, Best Schools in Thanjavur, Smart Classrooms in Thanjavur, School Transportation, Science and Computer Labs"
+        path="/facilities/"
+      />
       <Header />
 
       <section data-aos="fade-up">

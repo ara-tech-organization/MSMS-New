@@ -3,6 +3,7 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 
 import AboutHero from '../components/about/Hero';
+import Seo from '../components/Seo';
 import Header from '../components/Header';
 import AboutUs from '../components/about/AboutUs';
 import StatsCounter from '../components/about/Counter';
@@ -21,6 +22,12 @@ const About = () => {
 
   return (
     <>
+      <Seo
+        title="About | Morning Star Matriculation School (MSMS)"
+        description="Learn about Morning Star Matriculation School in Thanjavur, established in 1994, and our commitment to academic excellence and holistic education."
+        keywords="About Morning Star Matriculation School, Best Schools in Thanjavur, Matriculation School in Thanjavur, Quality Education in Thanjavur"
+        path="/about/"
+      />
       <Header />
 
       <section data-aos="fade-up">
